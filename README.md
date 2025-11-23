@@ -2,6 +2,16 @@ Adão Yuri Ferreira da Silva: RM559223
 
 João Vitor Lopes Santana: RM560781
 
+Link YouTube: 
+
+https://youtu.be/PMiN_iNOp8E
+
+ou
+
+https://www.youtube.com/watch?v=PMiN_iNOp8E
+
+
+
 # 🛡️ WorkSafe API — Spring Boot + PostgreSQL
 
 A **WorkSafe API** é uma aplicação backend desenvolvida em **Java 17**, utilizando **Spring Boot 3**, **JPA/Hibernate**, e **PostgreSQL**, com o objetivo de gerenciar usuários e permitir operações completas de CRUD para fins de demonstração acadêmica (Global Solution – FIAP).
